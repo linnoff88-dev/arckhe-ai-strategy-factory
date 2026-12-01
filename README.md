@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Flask-3.0+-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
@@ -433,7 +435,7 @@ python -m strategy_factory.main list
 ## Project Structure
 
 ```
-ai-strategy-factory/
+arckhe-ai-strategy-factory/
 ├── strategy_factory/           # Main package
 │   ├── webapp.py              # Flask web application
 │   ├── main.py                # CLI entry point
