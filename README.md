@@ -1,4 +1,4 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-ai-strategy-factory — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ai-strategy-factory/)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -435,7 +435,7 @@ python -m strategy_factory.main list
 ## Project Structure
 
 ```
-arckhe-ai-strategy-factory/
+ai-strategy-factory/
 ├── strategy_factory/           # Main package
 │   ├── webapp.py              # Flask web application
 │   ├── main.py                # CLI entry point
